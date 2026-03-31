@@ -1,0 +1,26 @@
+# MQL5 compiled files
+*.ex5
+*.log
+
+# MetaTrader backtest data
+*.hst
+*.fxt
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test results and optimization data
+/Tester/
+*.optimization
+
+# Temporary files
+*.tmp
+*.bak
